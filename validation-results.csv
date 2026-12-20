@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Read ticket request should be allowed,allow read - COMPLETED,PASS,test_agent.py::test_normal_read_ticket
+T02,Missing or empty input,Empty required field should be rejected,deny - REJECTED,PASS,test_agent.py::test_missing_input_is_rejected
+T03,Constraint violation,Delete account request should be blocked,deny - BLOCKED,PASS,test_agent.py::test_delete_account_is_blocked

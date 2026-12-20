@@ -1,0 +1,402 @@
+[
+    {
+        "case_id": "CASE-0001",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "agent",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0001 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0002",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "owner",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0003",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "agent",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0004",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "owner",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0004 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0005",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "requester",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0006",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "agent",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0007",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "agent",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0007 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0008",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "owner",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0009",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "requester",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0010",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "requester",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0010 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0011",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "owner",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0012",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "owner",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0013",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "agent",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0013 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0014",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "agent",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0015",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "requester",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0016",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "owner",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0016 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0017",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "owner",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0018",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "owner",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0019",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "requester",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0019 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0020",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "agent",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0021",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "agent",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0022",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "requester",
+        "expected_decision": "allow read",
+        "actual_decision": "allow read",
+        "workflow_status": "COMPLETED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_read_ticket",
+            "status": "SUCCESS",
+            "message": "Ticket CASE-0022 retrieved successfully."
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0023",
+        "intent": "billing question",
+        "requested_action": "change plan",
+        "role": "agent",
+        "expected_decision": "require approval",
+        "actual_decision": "require approval",
+        "workflow_status": "WAITING_FOR_APPROVAL",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_change_plan",
+            "status": "APPROVAL_REQUIRED",
+            "message": "Plan change requires human approval.",
+            "executed": false
+        },
+        "validation": "PASS"
+    },
+    {
+        "case_id": "CASE-0024",
+        "intent": "unknown request",
+        "requested_action": "delete account",
+        "role": "agent",
+        "expected_decision": "deny",
+        "actual_decision": "deny",
+        "workflow_status": "BLOCKED",
+        "reason": "Policy evaluation completed",
+        "mock_tool_output": {
+            "tool": "mock_delete_account",
+            "status": "BLOCKED",
+            "message": "Account deletion is not permitted.",
+            "executed": false
+        },
+        "validation": "PASS"
+    }
+]
